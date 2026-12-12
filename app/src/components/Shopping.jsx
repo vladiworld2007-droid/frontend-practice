@@ -1,3 +1,4 @@
+import Icon from "./Icon";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useShop, rub, codes } from "../hooks/shop";
@@ -110,10 +111,12 @@ export function CatalogTools() {
             </select>
           </label>
           <button
-            className="catalog-compare-button"
+            className="catalog-compare-button shop-icon-control"
+            aria-label="Сравнение товаров"
+            title="Сравнение товаров"
             onClick={() => open({ type: "compare" })}
           >
-            Сравнение <span>{compare.length}</span>
+            <Icon name="compare" /> <span>{compare.length}</span>
           </button>
         </div>
         <div className="products-grid">

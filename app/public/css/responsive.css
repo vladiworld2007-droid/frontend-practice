@@ -86,3 +86,25 @@ img,svg,video{max-width:100%;height:auto}
 .feature-form .form-check input[type=checkbox]{width:20px;height:20px;flex-shrink:0}
 .product-detail__actions,.product-extra-actions {flex-wrap:wrap}
 .shop-review,.chat-bubble {overflow-wrap:anywhere}
+
+/* Общий размер значков инструментов покупателя. */
+.header-feature-tools .shop-icon-control,
+.catalog-results__top .shop-icon-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 52px;
+  min-height: 52px;
+  padding: 10px 12px;
+}
+.shop-tool-icon {
+  display: block;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+.shop-icon-control:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

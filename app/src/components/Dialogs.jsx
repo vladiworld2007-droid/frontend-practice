@@ -4,16 +4,35 @@ import { useShop, rub } from "../hooks/shop";
 import { reply } from "../services/chat";
 import { Rating } from "./Products";
 import { RequestForm } from "./Shopping";
+import Icon from "./Icon";
 export function Tools() {
   const { open, favorites, entries } = useShop();
   return (
     <div className="header-feature-tools">
-      <button onClick={() => open({ type: "favorites" })}>
-        ♡ Избранное <span id="favorite-count">{favorites.length}</span>
+      <button
+        className="shop-icon-control"
+        aria-label="Избранное"
+        title="Избранное"
+        onClick={() => open({ type: "favorites" })}
+      >
+        <Icon name="favorites" />{" "}
+        <span id="favorite-count">{favorites.length}</span>
       </button>
-      <button onClick={() => open({ type: "account" })}>Личный кабинет</button>
-      <Link className="shop-header-link" to="/cart">
-        Корзина{" "}
+      <button
+        className="shop-icon-control"
+        aria-label="Личный кабинет"
+        title="Личный кабинет"
+        onClick={() => open({ type: "account" })}
+      >
+        <Icon name="account" />
+      </button>
+      <Link
+        className="shop-header-link shop-icon-control"
+        aria-label="Корзина"
+        title="Корзина"
+        to="/cart"
+      >
+        <Icon name="cart" />
         <span id="shop-count">{entries.reduce((s, [, q]) => s + q, 0)}</span>
       </Link>
     </div>
