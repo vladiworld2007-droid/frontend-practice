@@ -1,13 +1,4 @@
-# macOS
+node_modules/
+dist/
+.env*
 .DS_Store
-
-# IntelliJ IDEA
-.idea/
-*.iml
-
-# VS Code
-.vscode/
-
-# Temporary files
-*.log
-*.tmp

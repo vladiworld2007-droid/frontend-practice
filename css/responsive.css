@@ -82,3 +82,7 @@ img,svg,video{max-width:100%;height:auto}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+.filter-form input,.filter-form label,.filter-form fieldset,.catalog-results,.sort-control select {min-width:0;max-width:100%}
+.feature-form .form-check input[type=checkbox]{width:20px;height:20px;flex-shrink:0}
+.product-detail__actions,.product-extra-actions {flex-wrap:wrap}
+.shop-review,.chat-bubble {overflow-wrap:anywhere}
